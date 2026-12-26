@@ -1,7 +1,6 @@
 import {
 	createRootRoute,
 	HeadContent,
-	Link,
 	Outlet,
 	ScriptOnce,
 	Scripts,
@@ -10,10 +9,9 @@ import {
 import { type ReactNode, useEffect } from "react";
 import { Footer } from "#/components/layout/Footer";
 import { Header } from "#/components/layout/Header";
-import { Page, PageHeader } from "#/components/layout/PageHeader";
+import { NotFound } from "#/components/layout/NotFound";
 import { SmoothScroll } from "#/components/layout/SmoothScroll";
 import { headScript } from "#/components/layout/ThemeToggle";
-import { buttonClass } from "#/components/ui/Button";
 import appCss from "../styles.css?url";
 
 const icon =
@@ -85,18 +83,5 @@ function RootLayout() {
 			</main>
 			<Footer />
 		</>
-	);
-}
-
-function NotFound() {
-	return (
-		<Page>
-			<PageHeader title="This page isn't in the notebook">
-				<p>The link may be old or mistyped.</p>
-				<Link to="/plan" className={buttonClass("solid", "mt-8")}>
-					Go to the plan
-				</Link>
-			</PageHeader>
-		</Page>
 	);
 }

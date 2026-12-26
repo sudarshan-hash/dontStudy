@@ -1,4 +1,9 @@
-import { createFileRoute, Link, notFound } from "@tanstack/react-router";
+import {
+	createFileRoute,
+	Link,
+	notFound,
+	useHydrated,
+} from "@tanstack/react-router";
 import { ArrowLeft, ArrowRight, ExternalLink } from "lucide-react";
 import { useRef } from "react";
 import { buttonClass } from "#/components/ui/Button";
@@ -66,7 +71,9 @@ const steps: { kind: Item["kind"]; title: string; hint: string }[] = [
 
 function DayPage() {
 	const { day } = Route.useLoaderData();
-	const { tiny } = Route.useSearch();
+	// The ready HTML file is always the full day, so the 10-minute version waits for the browser.
+	const hydrated = useHydrated();
+	const tiny = Route.useSearch().tiny && hydrated;
 	const navigate = Route.useNavigate();
 	const { done } = useProgress();
 	const complete = isDayDone(done, day);
