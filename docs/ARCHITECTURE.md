@@ -32,6 +32,15 @@ TanStack Start (React 19, SSR, file routes), Vite, Tailwind v4, GSAP, Lenis, Bio
 | `/practices` | `practices.tsx` |
 | `/books`, with `#ai-engineering` and `#ddia` | `books.tsx` |
 
+## Going online
+
+`pnpm build` writes every page as a ready HTML file into `dist/client` (`prerender` in `vite.config.ts`), so any static host works and no server runs. Netlify reads `netlify.toml` and builds again after each push to `main`.
+
+- The build finds pages by following links. A page that no link reaches gets no file.
+- A file knows nothing about `?search` values. Read them only after `useHydrated()`, as the day page does with `tiny`.
+- `routes/404.tsx` becomes `404.html`, the page for wrong links.
+- For GitHub Pages the site would live under `/dontStudy/`, so it would also need a base path. That is not set up.
+
 ## Decisions worth knowing
 
 - **Progress** is in `localStorage` under `dontstudy.progress.v2`. All rules are in `lib/progress.ts`:

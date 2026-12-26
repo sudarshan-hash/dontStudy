@@ -74,7 +74,7 @@ Built with [TanStack Start](https://tanstack.com/start) (React 19), TypeScript, 
 - **Real data in the games.** The search labs use real results from the `bge-m3` embedding model, and one game compares them with BM25 keyword search.
 - **Tested code.** 18 of the 20 code samples in the lessons were run. The page marks the ones that were not.
 - **For every way to use it.** Every drag also works with a tap or the keyboard. Animations stop if your system asks for less motion. There is a light and a dark theme.
-- **No backend.** Lessons, plan and job posts are typed TypeScript files, so a wrong link between them fails the type check.
+- **No backend.** Lessons, plan and job posts are typed TypeScript files, so a wrong link between them fails the type check. The build turns every page into a ready HTML file, so any static host can serve it.
 
 | Command | What it does |
 |---|---|
