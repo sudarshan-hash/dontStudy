@@ -1,0 +1,108 @@
+{
+	"docs": [
+		{
+			"id": 1,
+			"text": "Code 1042: the bank refused the card."
+		},
+		{
+			"id": 2,
+			"text": "Code 1024: the payment page was open too long."
+		},
+		{
+			"id": 3,
+			"text": "Code 1402: the address is outside our area."
+		},
+		{
+			"id": 4,
+			"text": "Code 1204: the parcel is lost."
+		},
+		{
+			"id": 5,
+			"text": "Code 2104: the gift card is empty."
+		},
+		{
+			"id": 6,
+			"text": "Refunds reach your bank account in 5 working days."
+		},
+		{
+			"id": 7,
+			"text": "RX-7 trail shoe: runs small, so take one size up."
+		},
+		{
+			"id": 8,
+			"text": "RX-9 trail shoe: true to size, with a wide toe area."
+		},
+		{
+			"id": 9,
+			"text": "Swap a pair for another size within 30 days."
+		},
+		{
+			"id": 10,
+			"text": "Wash shoes by hand in cold water, never in a machine."
+		},
+		{
+			"id": 11,
+			"text": "Parcels usually arrive 3 to 5 days after they leave us."
+		},
+		{
+			"id": 12,
+			"text": "Sale shoes can be swapped, but we do not pay money back for them."
+		}
+	],
+	"questions": [
+		{
+			"id": "code",
+			"text": "Payment failed with 1402",
+			"answer": 3,
+			"words": [0.0, 2.285, 2.456, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+			"meaning": [
+				0.638, 0.605, 0.585, 0.543, 0.527, 0.46, 0.364, 0.303, 0.427, 0.326,
+				0.363, 0.443
+			]
+		},
+		{
+			"id": "card",
+			"text": "My card shows 1204",
+			"answer": 4,
+			"words": [
+				1.875, 0.0, 0.0, 2.655, 1.875, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0
+			],
+			"meaning": [
+				0.67, 0.611, 0.562, 0.706, 0.707, 0.482, 0.395, 0.348, 0.464, 0.347,
+				0.439, 0.348
+			]
+		},
+		{
+			"id": "clean",
+			"text": "How do I clean dirty sneakers?",
+			"answer": 10,
+			"words": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+			"meaning": [
+				0.281, 0.373, 0.342, 0.389, 0.359, 0.36, 0.393, 0.419, 0.512, 0.63,
+				0.404, 0.508
+			]
+		},
+		{
+			"id": "bank",
+			"text": "How many days until my bank shows the refund for a sale pair?",
+			"answer": 6,
+			"words": [
+				1.875, 0.0, 0.0, 0.0, 0.0, 2.929, 0.0, 0.0, 3.434, 0.0, 1.148, 1.787
+			],
+			"meaning": [
+				0.514, 0.495, 0.376, 0.467, 0.471, 0.724, 0.422, 0.397, 0.693, 0.408,
+				0.606, 0.605
+			]
+		},
+		{
+			"id": "hinglish",
+			"text": "Paisa wapas kab milega?",
+			"answer": 6,
+			"words": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+			"meaning": [
+				0.405, 0.402, 0.418, 0.423, 0.377, 0.359, 0.29, 0.292, 0.405, 0.305,
+				0.413, 0.379
+			]
+		}
+	]
+}

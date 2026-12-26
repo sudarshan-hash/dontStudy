@@ -1,0 +1,244 @@
+@import "tailwindcss";
+@import "@fontsource-variable/anek-latin/standard.css";
+@import "@fontsource/kalam/latin-400.css";
+@import "@fontsource/kalam/latin-700.css";
+@import "@fontsource-variable/jetbrains-mono/index.css";
+
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+/* Design tokens. See docs/DESIGN.md before adding a colour. */
+:root {
+	/* Height of the tab bar at the bottom. Only phones have one. */
+	--tabbar: 0rem;
+	color-scheme: light dark;
+	--paper: light-dark(#edf1f8, #0f1530);
+	--sheet: light-dark(#ffffff, #182044);
+	--rule: light-dark(#c9d5ea, #2a3566);
+	--track: light-dark(#7c88b4, #6f7db8);
+	--ink: light-dark(#141d54, #ecf0fd);
+	--ink-soft: light-dark(#46517f, #b1bbe0);
+	--pen: light-dark(#2740d0, #9db0ff);
+	--on-pen: light-dark(#ffffff, #0f1530);
+	--red: light-dark(#c91b39, #ff8496);
+	--tick: light-dark(#08704b, #66d9a8);
+	--hi: #ffe15a;
+	--on-hi: #141d54;
+	--code: #121a42;
+	--on-code: #e6ebff;
+}
+:root[data-theme="light"] {
+	color-scheme: light;
+}
+:root[data-theme="dark"] {
+	color-scheme: dark;
+}
+
+@media (width < 40rem) {
+	:root {
+		--tabbar: calc(3.75rem + env(safe-area-inset-bottom, 0px));
+	}
+}
+
+@theme inline {
+	--color-paper: var(--paper);
+	--color-sheet: var(--sheet);
+	--color-rule: var(--rule);
+	--color-track: var(--track);
+	--color-ink: var(--ink);
+	--color-ink-soft: var(--ink-soft);
+	--color-pen: var(--pen);
+	--color-on-pen: var(--on-pen);
+	--color-red: var(--red);
+	--color-tick: var(--tick);
+	--color-hi: var(--hi);
+	--color-on-hi: var(--on-hi);
+	--color-code: var(--code);
+	--color-on-code: var(--on-code);
+	--font-sans: "Anek Latin Variable", system-ui, sans-serif;
+	--font-hand: "Kalam", cursive;
+	--font-mono: "JetBrains Mono Variable", ui-monospace, monospace;
+	--ease-pen: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@layer base {
+	html {
+		background: var(--paper);
+		color: var(--ink);
+		font-family: var(--font-sans);
+		font-size: 106.25%;
+		line-height: 1.55;
+		scrollbar-gutter: stable;
+		/* A focused link must not stop behind the tab bar. */
+		scroll-padding-bottom: var(--tabbar);
+	}
+	body {
+		margin: 0;
+		padding: 0 env(safe-area-inset-right, 0px) var(--tabbar) env(safe-area-inset-left, 0px);
+		overflow-x: clip;
+	}
+	h1,
+	h2,
+	h3 {
+		text-wrap: balance;
+		line-height: 1.05;
+	}
+	p,
+	li {
+		text-wrap: pretty;
+	}
+	:focus-visible {
+		outline: 3px solid var(--pen);
+		outline-offset: 3px;
+		border-radius: 4px;
+	}
+	::selection {
+		background: var(--hi);
+		color: var(--on-hi);
+	}
+	button {
+		cursor: pointer;
+	}
+}
+
+@layer components {
+	/* Notebook paper, only in the hero. One line every 2.5rem, so text with leading-[2.5rem] can sit on it. */
+	.ruled {
+		background-image: linear-gradient(to bottom, transparent calc(2.5rem - 1px), var(--rule) calc(2.5rem - 1px));
+		background-size: 100% 2.5rem;
+	}
+	.display {
+		font-weight: 800;
+		font-stretch: 85%;
+		letter-spacing: -0.02em;
+		line-height: 0.92;
+	}
+	/* Title sizes also look at the height of the screen, so the content below stays visible. */
+	.page-title {
+		font-size: clamp(2.5rem, min(6.5vw, 11svh), 5rem);
+	}
+	.title {
+		font-size: clamp(2.1rem, min(5vw, 8svh), 3.8rem);
+	}
+	.mark {
+		background: var(--hi);
+		color: var(--on-hi);
+		padding: 0.02em 0.18em;
+		border-radius: 0.12em;
+		box-decoration-break: clone;
+	}
+	.range {
+		appearance: none;
+		inline-size: 100%;
+		block-size: 2.5rem;
+		margin: 0;
+		background: transparent;
+		cursor: pointer;
+	}
+	.range::-webkit-slider-runnable-track {
+		block-size: 0.5rem;
+		border-radius: 999px;
+		background: linear-gradient(to right, var(--pen) var(--fill), var(--track) var(--fill));
+	}
+	.range::-webkit-slider-thumb {
+		appearance: none;
+		inline-size: 1.5rem;
+		block-size: 1.5rem;
+		margin-block-start: -0.5rem;
+		border: 4px solid var(--sheet);
+		border-radius: 50%;
+		background: var(--pen);
+		box-shadow: 0 0 0 2px var(--pen);
+	}
+	.range::-moz-range-track {
+		block-size: 0.5rem;
+		border-radius: 999px;
+		background: var(--track);
+	}
+	.range::-moz-range-progress {
+		block-size: 0.5rem;
+		border-radius: 999px;
+		background: var(--pen);
+	}
+	.range::-moz-range-thumb {
+		inline-size: 1.1rem;
+		block-size: 1.1rem;
+		border: 4px solid var(--sheet);
+		border-radius: 50%;
+		background: var(--pen);
+		box-shadow: 0 0 0 2px var(--pen);
+	}
+}
+
+/* Intro elements wait for GSAP. The head script adds .motion only when motion is allowed;
+   the CSS animation shows them anyway if JavaScript never finishes loading. */
+html.motion [data-intro] {
+	visibility: hidden;
+	animation: intro-failsafe 0s linear 4s forwards;
+}
+@keyframes intro-failsafe {
+	to {
+		visibility: visible;
+	}
+}
+
+::view-transition-old(root),
+::view-transition-new(root) {
+	animation-duration: 0.28s;
+}
+@media (prefers-reduced-motion: reduce) {
+	::view-transition-group(*),
+	::view-transition-old(*),
+	::view-transition-new(*) {
+		animation: none !important;
+	}
+}
+
+/* Theme toggle icons. The system theme applies until the user picks one. */
+.theme-dark-only {
+	display: none;
+}
+[data-theme="dark"] .theme-dark-only {
+	display: block;
+}
+[data-theme="dark"] .theme-light-only {
+	display: none;
+}
+@media (prefers-color-scheme: dark) {
+	:root:not([data-theme="light"]) .theme-dark-only {
+		display: block;
+	}
+	:root:not([data-theme="light"]) .theme-light-only {
+		display: none;
+	}
+}
+
+/* Highlighter that sweeps across a link's text on hover. */
+.sweep {
+	background: linear-gradient(var(--hi), var(--hi)) no-repeat 0 60% / 0% 0.75em;
+	padding-inline: 0.1em;
+}
+:is(a, button):is(:hover, :focus-visible) .sweep {
+	background-size: 100% 0.75em;
+	color: var(--on-hi);
+}
+/* Pen line through a finished task. Works across wrapped lines. */
+.penline {
+	background: linear-gradient(var(--tick), var(--tick)) no-repeat 0 58% / 0% 2px;
+}
+:checked + span .penline {
+	background-size: 100% 2px;
+}
+@media (prefers-reduced-motion: no-preference) {
+	.sweep,
+	.penline {
+		transition: background-size 0.35s var(--ease-pen), color 0.2s;
+	}
+}
+/* Room for the tail of the "y", which the letter mask would cut off. */
+.hero-char-mask {
+	padding-bottom: 0.24em;
+	margin-bottom: -0.24em;
+}
+#main:focus {
+	outline: none;
+}

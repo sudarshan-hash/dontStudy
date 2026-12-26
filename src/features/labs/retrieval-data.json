@@ -1,0 +1,158 @@
+{
+	"model": "bge-m3",
+	"dimensions": 1024,
+	"keptBy2d": 0.251,
+	"docs": [
+		{
+			"id": 1,
+			"text": "You can return any item within 30 days of delivery.",
+			"x": 0.006,
+			"y": 0.7
+		},
+		{
+			"id": 2,
+			"text": "Sale items can be returned within 7 days of delivery.",
+			"x": 0.0,
+			"y": 0.825
+		},
+		{
+			"id": 3,
+			"text": "Refunds reach your bank account in 5 working days.",
+			"x": 0.03,
+			"y": 0.577
+		},
+		{
+			"id": 4,
+			"text": "We email you a tracking link when your order leaves our warehouse.",
+			"x": 0.45,
+			"y": 0.675
+		},
+		{
+			"id": 5,
+			"text": "Normal delivery takes 3 to 5 days.",
+			"x": 0.162,
+			"y": 0.887
+		},
+		{
+			"id": 6,
+			"text": "If your order is more than 2 days late, write to our support team.",
+			"x": 0.25,
+			"y": 0.782
+		},
+		{
+			"id": 7,
+			"text": "You can pay by card, by UPI, or in cash on delivery.",
+			"x": 0.326,
+			"y": 0.683
+		},
+		{
+			"id": 8,
+			"text": "We never store your card number.",
+			"x": 0.558,
+			"y": 0.035
+		},
+		{
+			"id": 9,
+			"text": "To get a different size, choose Exchange on your order page.",
+			"x": 0.697,
+			"y": 1.0
+		},
+		{
+			"id": 10,
+			"text": "Our shoes run small, so pick one size bigger.",
+			"x": 0.837,
+			"y": 0.974
+		},
+		{
+			"id": 11,
+			"text": "You can reset your password from the login page.",
+			"x": 0.409,
+			"y": 0.454
+		},
+		{
+			"id": 12,
+			"text": "You can change your address until the order is packed.",
+			"x": 0.525,
+			"y": 0.85
+		},
+		{
+			"id": 13,
+			"text": "Gift cards are valid for one year.",
+			"x": 0.33,
+			"y": 0.358
+		},
+		{
+			"id": 14,
+			"text": "Support is open from 9 am to 6 pm, Monday to Saturday.",
+			"x": 0.229,
+			"y": 0.54
+		}
+	],
+	"questions": [
+		{
+			"id": "pay",
+			"lang": "en",
+			"text": "Can I pay when the box arrives?",
+			"meaning": null,
+			"answer": 7,
+			"x": 0.41,
+			"y": 0.793,
+			"scores": [
+				0.586, 0.578, 0.614, 0.596, 0.624, 0.585, 0.704, 0.467, 0.582, 0.467,
+				0.403, 0.696, 0.581, 0.513
+			]
+		},
+		{
+			"id": "refund",
+			"lang": "hi",
+			"text": "मेरा पैसा वापस कब मिलेगा?",
+			"meaning": "When will I get my money back?",
+			"answer": 3,
+			"x": 0.218,
+			"y": 0.415,
+			"scores": [
+				0.655, 0.648, 0.737, 0.514, 0.597, 0.577, 0.545, 0.512, 0.491, 0.456,
+				0.508, 0.544, 0.553, 0.537
+			]
+		},
+		{
+			"id": "size",
+			"lang": "en",
+			"text": "How do I swap my shoes for a bigger pair?",
+			"meaning": null,
+			"answer": 9,
+			"x": 1.0,
+			"y": 0.956,
+			"scores": [
+				0.401, 0.405, 0.379, 0.399, 0.451, 0.421, 0.443, 0.371, 0.629, 0.701,
+				0.415, 0.557, 0.387, 0.355
+			]
+		},
+		{
+			"id": "late",
+			"lang": "en",
+			"text": "My parcel has not come. What should I do?",
+			"meaning": null,
+			"answer": 6,
+			"x": 0.404,
+			"y": 0.821,
+			"scores": [
+				0.555, 0.563, 0.561, 0.573, 0.655, 0.644, 0.557, 0.442, 0.527, 0.529,
+				0.431, 0.644, 0.503, 0.473
+			]
+		},
+		{
+			"id": "job",
+			"lang": "en",
+			"text": "Do you hire Python developers?",
+			"meaning": null,
+			"answer": null,
+			"x": 0.83,
+			"y": 0.0,
+			"scores": [
+				0.307, 0.317, 0.334, 0.346, 0.35, 0.398, 0.363, 0.371, 0.355, 0.372,
+				0.322, 0.38, 0.369, 0.368
+			]
+		}
+	]
+}
