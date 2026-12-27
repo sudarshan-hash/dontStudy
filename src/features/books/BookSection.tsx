@@ -1,6 +1,7 @@
 import { Link } from "@tanstack/react-router";
 import { ExternalLink } from "lucide-react";
 import { Reveal } from "#/components/motion/Reveal";
+import { buttonClass } from "#/components/ui/Button";
 import type { Book } from "#/content/books";
 import { chapterKey, ownKey, toggleShelf, useShelf } from "#/lib/shelf";
 import { BookCover } from "./BookCover";
@@ -66,7 +67,18 @@ export function BookSection({ book }: { book: Book }) {
 								</ul>
 							</Fact>
 						</dl>
-						<p className="mt-5">
+						<p className="mt-5 flex flex-wrap items-center gap-x-6 gap-y-3">
+							<a
+								href={book.amazon}
+								target="_blank"
+								rel="noreferrer"
+								className={buttonClass()}
+							>
+								<span>
+									Buy on Amazon<span className="sr-only">: {book.title}</span>
+								</span>
+								<ExternalLink aria-hidden size={18} />
+							</a>
 							<Out href={book.site.href}>{book.site.label}</Out>
 						</p>
 					</div>

@@ -37,11 +37,12 @@
 
 - Many readers can't buy the books yet. The page is a reminder, so keep the exact edition, ISBN and "what to check in the shop" right, and never make a book necessary for the plan.
 - Link only to legal free reading, from the authors or their university. Never link to a copied PDF.
+- "Buy on Amazon" opens amazon.in, because the job posts are from India. The link must open the same ISBN as the page shows: `amazon.in/dp/` and the 10-digit ISBN. It is a plain link, nobody earns from it. All three books are the Indian editions, which have their own ISBN, number of pages and cover. If you change an edition, change all of these together.
 - The lessons under each AI Engineering chapter come from `sources` in `concepts.ts`. Don't write them by hand.
 - "Read first" and "when to read" are our advice, not the author's.
 
 ## Facts that may go out of date
 
-Checked on 26 December 2026: Ollama's Python calls, `qwen3:4b-instruct` and `bge-m3` (1024 numbers per text), LangChain 1.7 (`create_agent`), LangGraph 1.3, pgvector's SQL, and the MCP Python package 2.4 (`MCPServer`). Check the official docs before changing them. The book facts were read on the same day: the edition, pages and ISBN of Designing Data-Intensive Applications on Martin Kleppmann's site, the chapters of AI Engineering in Chip Huyen's GitHub repository. For the second edition of Designing Data-Intensive Applications, O'Reilly's own page was not reachable, so its chapter titles come from search results.
+Checked on 26 December 2026: Ollama's Python calls, `qwen3:4b-instruct` and `bge-m3` (1024 numbers per text), LangChain 1.7 (`create_agent`), LangGraph 1.3, pgvector's SQL, and the MCP Python package 2.4 (`MCPServer`). Check the official docs before changing them. The book facts were read on the same day: the second edition of Designing Data-Intensive Applications on Martin Kleppmann's site, the chapters of AI Engineering in Chip Huyen's GitHub repository. For the second edition of Designing Data-Intensive Applications, O'Reilly's own page was not reachable, so its chapter titles come from search results. The facts of The Pragmatic Programmer were read on 27 December 2026: the chapters and free PDFs on the authors' site (pragprog.com). The ISBN, pages and covers of the three Indian editions were read on amazon.in on the same day, and the ISBNs also on the photos of the back covers.
 
 `harness.py` in the `agent-harness` lesson was run with `qwen3:4b-instruct`: approve, refuse, and a missing price. The amounts the lesson says the model invented come from those runs. Deep Agents was not run, the lesson only links to its docs.

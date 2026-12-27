@@ -77,6 +77,15 @@ export function Footer() {
 								</Link>
 							</li>
 							<li>
+								<Link
+									to="/books"
+									hash="pragmatic-programmer"
+									className={linkClass}
+								>
+									Book: The Pragmatic Programmer
+								</Link>
+							</li>
+							<li>
 								<a href="https://academy.langchain.com/" className={linkClass}>
 									LangChain Academy, free course
 								</a>

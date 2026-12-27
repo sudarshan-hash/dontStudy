@@ -1,6 +1,6 @@
 # dontStudy: guide for agents
 
-A learning site that prepares its reader for AI Engineer and Agentic AI jobs: 42-day plan, 37 concepts, 9 mouse games, 6 labs, a page with two books, and a chart of real job posts. The assistant that the reader builds is practice, not the goal, so don't present the site as "build a chatbot". Read the doc that matches your task before editing:
+A learning site that prepares its reader for AI Engineer and Agentic AI jobs: 42-day plan, 37 concepts, 9 mouse games, 6 labs, a page with three books, and a chart of real job posts. The assistant that the reader builds is practice, not the goal, so don't present the site as "build a chatbot". Read the doc that matches your task before editing:
 
 - Structure, routes, progress storage: `docs/ARCHITECTURE.md`
 - Plan, lessons, wording, sources: `docs/CONTENT.md`

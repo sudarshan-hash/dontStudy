@@ -1,12 +1,13 @@
 import aiEngineering from "#/assets/books/ai-engineering.webp";
 import ddia from "#/assets/books/ddia-2e.webp";
+import pragmaticProgrammer from "#/assets/books/pragmatic-programmer-20th.webp";
 import { concepts } from "./concepts";
 import type { ConceptSlug } from "./types";
 
-/** Facts read on 26 December 2026 on the authors' own pages. Chapter titles are the real ones. */
+/** Facts read on 26 and 27 December 2026 on the authors' and publishers' own pages. Chapter titles are the real ones. */
 export type Book = {
 	/** Also the anchor on the page: /books#ai-engineering */
-	id: "ai-engineering" | "ddia";
+	id: "ai-engineering" | "ddia" | "pragmatic-programmer";
 	title: string;
 	subtitle: string;
 	authors: string;
@@ -18,6 +19,8 @@ export type Book = {
 	when: string;
 	/** What to check in the shop. */
 	buy: string;
+	/** The Amazon page of exactly this ISBN. */
+	amazon: string;
 	site: { label: string; href: string };
 	/** Legal and free, for the time before you buy the book. */
 	free: { label: string; href: string; note: string }[];
@@ -43,12 +46,13 @@ export const books: Book[] = [
 		title: "AI Engineering",
 		subtitle: "Building Applications with Foundation Models",
 		authors: "Chip Huyen",
-		facts: "O'Reilly, 2025, about 500 pages",
-		isbn: "9781098166304",
+		facts: "Shroff/O'Reilly, Indian edition in full colour, 2024, 536 pages",
+		isbn: "9789355426666",
 		cover: aiEngineering,
 		why: "It is the main book behind this site. It explains how to build with ready models: prompts, RAG, agents, testing and running costs.",
 		when: "Together with the plan. Finish a lesson first, then read the chapter it names.",
-		buy: "The cover shows an owl on a branch. It is not a code book, so keep building beside it.",
+		buy: 'The cover shows an owl on a branch and a red "Full Colour Edition" sticker. It is not a code book, so keep building beside it.',
+		amazon: "https://www.amazon.in/dp/9355426666",
 		site: {
 			label: "The author's page for the book",
 			href: "https://github.com/chiphuyen/aie-book",
@@ -84,12 +88,14 @@ export const books: Book[] = [
 		subtitle:
 			"The Big Ideas Behind Reliable, Scalable, and Maintainable Systems",
 		authors: "Martin Kleppmann and Chris Riccomini",
-		facts: "O'Reilly, second edition, March 2026, 670 pages",
-		isbn: "9781098119065",
+		facts:
+			"Shroff/O'Reilly, second edition, Indian edition in black and white, 2026, 672 pages",
+		isbn: "9789368089049",
 		cover: ddia,
 		why: "AI apps still need databases, queues and servers that don't lose data. This book explains the choices behind them, and system design interviews ask about the same choices.",
 		when: "After the 42 days, slowly. One chapter in one or two weeks is a good speed.",
-		buy: 'Look for "2nd Edition" in the corner of a white cover. The first edition is from 2017 and has a red cover.',
+		buy: 'Look for "2nd Edition" in the corner of a white cover, and a black "Grayscale Indian Reprint" sticker. The first edition is from 2017 and has a red cover.',
+		amazon: "https://www.amazon.in/dp/9368089043",
 		site: {
 			label: "The author's page for the second edition",
 			href: "https://martin.kleppmann.com/2026/03/24/designing-data-intensive-applications-2e.html",
@@ -130,6 +136,53 @@ export const books: Book[] = [
 			{ title: "Stream Processing" },
 			{ title: "A Philosophy of Streaming Systems" },
 			{ title: "Doing the Right Thing" },
+		],
+	},
+	{
+		id: "pragmatic-programmer",
+		title: "The Pragmatic Programmer",
+		subtitle: "Your Journey to Mastery",
+		authors: "David Thomas and Andrew Hunt",
+		facts:
+			"Pearson, 20th Anniversary Edition, Indian edition in black and white, 322 pages",
+		isbn: "9789353949433",
+		cover: pragmaticProgrammer,
+		why: "An AI app is still normal software. This book teaches the habits that keep code easy to change: small steps, tests, clear names, and each fact in only one place. It works for every programming language.",
+		when: "Any time, also during the 42 days. Each topic is only two to ten pages, so one topic fits into a tired evening.",
+		buy: 'Look for "20th Anniversary Edition" on a dark cover with wood tools and a red corner. The first edition is from 1999.',
+		amazon: "https://www.amazon.in/dp/9353949432",
+		site: {
+			label: "The authors' page for the book",
+			href: "https://pragprog.com/titles/tpp20/the-pragmatic-programmer-20th-anniversary-edition/",
+		},
+		free: [
+			{
+				label: "The Evils of Duplication",
+				href: "https://media.pragprog.com/titles/tpp20/dry.pdf",
+				note: "a PDF from chapter 2, about keeping each fact in one place",
+			},
+			{
+				label: "Don't Outrun Your Headlights",
+				href: "https://media.pragprog.com/titles/tpp20/dont-outrun-your-headlights.pdf",
+				note: "a short PDF from chapter 4, about small steps",
+			},
+		],
+		chapters: [
+			{ title: "A Pragmatic Philosophy" },
+			{
+				title: "A Pragmatic Approach",
+				first: "It helps you start a project with a small version that works.",
+			},
+			{ title: "The Basic Tools" },
+			{ title: "Pragmatic Paranoia" },
+			{ title: "Bend, or Break" },
+			{ title: "Concurrency" },
+			{
+				title: "While You Are Coding",
+				first: "You should know why code works, also when AI wrote it.",
+			},
+			{ title: "Before the Project" },
+			{ title: "Pragmatic Projects" },
 		],
 	},
 ];

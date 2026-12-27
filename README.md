@@ -17,7 +17,7 @@ It is for developers who know some Python and want to build with LLMs: prompts, 
 | **37 short lessons** | One idea each, with common mistakes, interview questions and sources. |
 | **9 games and 6 labs** | You make the choices of an AI engineer and see what goes wrong. |
 | **Job chart** | The skills that 24 real AI engineer job posts in India ask for. |
-| **Checklist and books** | Habits for your own project, and two books to read next. |
+| **Checklist and books** | Habits for your own project, and three books to read next. |
 
 ## Take a look
 
@@ -95,6 +95,6 @@ To change something, start in `src/content/`: `plan.ts`, `concepts.ts`, `jobs.ts
 
 ## Sources and rights
 
-The lessons are written in our own words. The main sources are *AI Engineering* by Chip Huyen (O'Reilly), Redis's guide to RAG and the official docs, and each lesson names its own. The book covers belong to O'Reilly Media.
+The lessons are written in our own words. The main sources are *AI Engineering* by Chip Huyen (O'Reilly), Redis's guide to RAG and the official docs, and each lesson names its own. The book covers belong to O'Reilly Media, Shroff Publishers and Pearson.
 
 © 2026 Sudarshan Tambe. All rights reserved, all excuses deleted.

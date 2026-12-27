@@ -30,7 +30,7 @@ TanStack Start (React 19, SSR, file routes), Vite, Tailwind v4, GSAP, Lenis, Bio
 | `/concepts`, `/concepts/$slug` | `concepts.index.tsx`, `concepts.$slug.tsx` |
 | `/labs`, `/labs/$slug`: games and labs, called "Play" in the menu | `labs.index.tsx`, `labs.$slug.tsx` |
 | `/practices` | `practices.tsx` |
-| `/books`, with `#ai-engineering` and `#ddia` | `books.tsx` |
+| `/books`, with `#ai-engineering`, `#ddia` and `#pragmatic-programmer` | `books.tsx` |
 
 ## Going online
 

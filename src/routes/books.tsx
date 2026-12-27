@@ -21,7 +21,9 @@ function Books() {
 			{books.map((book) => (
 				<BookSection key={book.id} book={book} />
 			))}
-			<p className="text-ink-soft">Cover pictures: O'Reilly Media.</p>
+			<p className="text-ink-soft">
+				Cover pictures: Shroff/O'Reilly and Pearson.
+			</p>
 		</Page>
 	);
 }
